@@ -1,0 +1,2 @@
+2b881754aaaf4642db55f50fa96163d1996b5f782a1643481e8d84dbf1c16e64  BatteryHub-Taskbar-Setup-v1.8.exe
+6bae60282b3001428fc3bd9cbdb849b74199681e7ce58cb665115fa866e2af31  BatteryHub-v1.8-source.zip

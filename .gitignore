@@ -1,0 +1,5 @@
+/docs/board.local.md
+# ไฟล์ติดตั้งเก็บใน GitHub Releases ไม่เก็บใน git
+*.exe
+*.zip
+*.msi
