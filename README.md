@@ -1,36 +1,29 @@
 # tool-self-builds
 
-คลังรวมโปรแกรมและเครื่องมือเล็ก ๆ ที่เจ้าของแจกฟรี เก็บไว้ที่เดียว แยกโฟลเดอร์ละตัว พร้อมวิธีติดตั้งภาษาไทย
+รวมโปรแกรมแจกฟรีที่เจอแล้วน่าใช้ไว้ที่เดียว ทุกตัวมีปุ่มดาวน์โหลดและคู่มือภาษาไทย
 
-## รายการเครื่องมือ
+## โปรแกรมทั้งหมด
 
-| เครื่องมือ | ใช้ทำอะไร | เวอร์ชัน | ระบบ | สัญญาอนุญาต | ดาวน์โหลด | คู่มือ |
-|---|---|---|---|---|---|---|
-| **BatteryHub** (Wireless Device Battery Monitor) | ดูแบตเมาส์ หูฟัง และอุปกรณ์ไร้สายบนแถบงาน | 1.8 | Windows 10 / 11 | GPL-3.0-or-later | [**ตัวติดตั้ง .exe**](https://github.com/faizbenbenyapol/tool-self-builds/releases/download/battery-monitor-v1.8/BatteryHub-Taskbar-Setup-v1.8.exe) | [อ่านคู่มือ](tools/wireless-battery-monitor/README.md) |
+| โปรแกรม | ใช้ทำอะไร | เวอร์ชัน | ใช้กับ | ดาวน์โหลด | คู่มือ |
+|---|---|---|---|---|---|
+| **BatteryHub** | ดูแบตเมาส์ คีย์บอร์ด หูฟัง และอุปกรณ์ไร้สายบนแถบงานข้างนาฬิกา | 1.8 | Windows 10 / 11 | [**ดาวน์โหลด**](https://github.com/faizbenbenyapol/tool-self-builds/releases/download/battery-monitor-v1.8/BatteryHub-Taskbar-Setup-v1.8.exe) (2.4 MB) | [อ่านคู่มือ](tools/wireless-battery-monitor/README.md) |
 
-## วิธีใช้คลังนี้
+## ติดตั้ง BatteryHub
 
-1. หาเครื่องมือที่ต้องการในตารางข้างบน
-2. กด **อ่านคู่มือ** ดูว่าต้องใช้อะไรและมีข้อควรระวังอะไร
-3. กดลิงก์ในช่อง **ดาวน์โหลด** หรือไปที่หน้า [Releases](https://github.com/faizbenbenyapol/tool-self-builds/releases)
-4. ทำตามขั้นตอนติดตั้งในคู่มือของเครื่องมือนั้น
+1. กด [**ดาวน์โหลด**](https://github.com/faizbenbenyapol/tool-self-builds/releases/download/battery-monitor-v1.8/BatteryHub-Taskbar-Setup-v1.8.exe)
+2. เปิดโฟลเดอร์ Downloads แล้วดับเบิลคลิกไฟล์ที่โหลดมา
+3. ถ้าขึ้น **Windows protected your PC** ให้[ตรวจไฟล์ตามคู่มือ](tools/wireless-battery-monitor/README.md#ตรวจว่าไฟล์ตรงกับต้นฉบับ)ก่อน ถ้าตรงและคุณยอมรับความเสี่ยง กด **More info** → **Run anyway**
+4. กด **Install**
+5. ดูที่แถบงานข้างนาฬิกา จะเห็นเปอร์เซ็นต์แบตของอุปกรณ์ **คลิกขวา**ตรงนั้นเพื่อเปิดเมนู (เปลี่ยนเป็นภาษาไทยได้ที่ **Settings** → **Language**)
 
-ไฟล์ติดตั้งทุกเวอร์ชันอยู่ใน [Releases](https://github.com/faizbenbenyapol/tool-self-builds/releases) ไม่ได้อยู่ในโฟลเดอร์ ส่วนโฟลเดอร์เก็บคู่มือ ประวัติเวอร์ชัน สัญญาอนุญาต และรหัสตรวจสอบไฟล์
+## ควรรู้ก่อนใช้
 
-## โครงสร้าง
+- **ฟรี** ถ้ามีคนขาย BatteryHub ให้ อย่าจ่าย
+- ตัวติดตั้ง **ไม่ได้เซ็นลายเซ็นดิจิทัล** ที่นี่ตรวจแค่ว่าไฟล์ตรงกับที่ผู้พัฒนาปล่อย ยังไม่ได้รันทดสอบหรือตรวจความปลอดภัย
+- สำเนาที่นี่อาจเก่ากว่า[รุ่นล่าสุดของผู้พัฒนา](https://github.com/ferloom/Wireless-Device-Battery-Monitor/releases/latest)
 
-```
-tools/
-  _template/                 แบบฟอร์มสำหรับเพิ่มเครื่องมือใหม่
-  wireless-battery-monitor/  BatteryHub
-```
+## เครดิต
 
-## เพิ่มเครื่องมือใหม่
+โปรแกรมเป็นของผู้สร้างเดิม คลังนี้แค่เก็บสำเนาไว้ให้หาง่าย และไม่เกี่ยวข้องกับผู้สร้าง
 
-คัดลอก [`tools/_template`](tools/_template/README.md) ไปเป็นโฟลเดอร์ใหม่ แล้วทำตามรายการตรวจในไฟล์นั้น
-
-## สิทธิ์และความรับผิดชอบ
-
-- เครื่องมือแต่ละตัวเป็นของผู้สร้างเดิม และใช้สัญญาอนุญาตของตัวเอง ดูไฟล์ `LICENSE` ในแต่ละโฟลเดอร์
-- คลังนี้เก็บสำเนาไว้ให้หาง่าย ไม่ได้เป็นผู้พัฒนา และไม่เกี่ยวข้องกับผู้สร้างเดิม
-- สำเนาที่นี่อาจเก่ากว่าต้นทาง คู่มือของแต่ละตัวมีลิงก์ไปรุ่นล่าสุด
+- **BatteryHub** โดย [ferloom](https://github.com/ferloom/Wireless-Device-Battery-Monitor) เขียนใหม่จากงานของ krisgfx9 · สัญญาอนุญาต [GPL-3.0-or-later](tools/wireless-battery-monitor/LICENSE)
